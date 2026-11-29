@@ -10,13 +10,13 @@
   8  [APM]erevos             31.16  37.99  6.83   32    25-7
   9  [V]ic                   30.71  36.03  5.32  110   79-31
  10  SK10                    30.19  37.07  6.88   33    26-7
- 11  FRODODOR                29.32  35.84  6.51   48   32-16
- 12  quejour                 29.31  35.43  6.11   50   32-18
- 13  NoBrainCellGaming       29.22  34.71  5.48   88   49-39
- 14  Vinagrito               28.52  34.96  6.44   35   22-13
- 15  Knochentroke            28.37  34.05  5.68   83   56-27
- 16  EVILBROCCOLI            28.20  35.28  7.08   22    16-6
- 17  Skullhead               28.08  34.51  6.43   42   26-16
+ 11  Skullhead               29.41  35.80  6.40   43   27-16
+ 12  FRODODOR                29.32  35.84  6.51   48   32-16
+ 13  quejour                 29.31  35.43  6.11   50   32-18
+ 14  NoBrainCellGaming       29.22  34.71  5.48   88   49-39
+ 15  Vinagrito               28.52  34.96  6.44   35   22-13
+ 16  Knochentroke            28.37  34.05  5.68   83   56-27
+ 17  EVILBROCCOLI            28.20  35.28  7.08   22    16-6
  18  [iS]BarscrewlSports     28.07  33.85  5.78   89   56-33
  19  Hrii3y                  27.42  33.79  6.37   43   29-14
  20  ShhDontTalkToMe         27.41  34.27  6.86   28    19-9
@@ -28,7 +28,7 @@
   ...
  95  Mardock *               16.14  23.66  7.52    6     3-3
   ...
-141  [SMRT]Felnious           9.94  17.35  7.41   21    5-16
+130  [SMRT]Felnious          11.71  19.07  7.36   22    6-16
 
 * Mardock: as if 15 games (real: 6) (sigma 7.52 = median of 15-game players)
 ```
