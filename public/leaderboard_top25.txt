@@ -16,8 +16,8 @@
  14  NoBrainCellGaming       29.22  34.71  5.48   88   49-39
  15  ShhDontTalkToMe         28.65  35.45  6.80   29    20-9
  16  EVILBROCCOLI            28.20  35.28  7.08   22    16-6
- 17  Knochentroke            28.20  33.87  5.67   84   56-28
- 18  [iS]BarscrewlSports     28.07  33.85  5.78   89   56-33
+ 17  [iS]BarscrewlSports     28.07  33.85  5.78   89   56-33
+ 18  Knochentroke            28.06  33.72  5.65   85   56-29
  19  Vinagrito               27.91  34.30  6.38   37   22-15
  20  Hrii3y                  27.42  33.79  6.37   43   29-14
  21  No_Air                  27.26  33.21  5.95   67   37-30
@@ -28,7 +28,7 @@
   ...
  95  Mardock *               16.12  23.66  7.54    6     3-3
   ...
-131  [SMRT]Felnious          11.71  19.07  7.36   22    6-16
+130  [SMRT]Felnious          11.71  19.07  7.36   22    6-16
 
 * Mardock: as if 15 games (real: 6) (sigma 7.54 = median of 15-game players)
 ```
