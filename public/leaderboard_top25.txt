@@ -4,7 +4,7 @@
   2  Sinbearer               37.49  43.86  6.37   52   39-13
   3  Pyroglacious            36.62  43.01  6.39   54    45-9
   4  Dive                    35.80  40.17  4.37  168   99-69
-  5  [SMRT]SharpPencil       33.37  37.72  4.35  192  102-90
+  5  [SMRT]SharpPencil       33.86  38.20  4.34  193  103-90
   6  [Crd]MourningPhoenix    33.24  39.87  6.62   40   30-10
   7  KingBenjai              31.40  38.65  7.25   26    21-5
   8  [V]ic                   30.71  36.03  5.32  110   79-31
@@ -14,12 +14,12 @@
  12  FRODODOR                29.32  35.84  6.51   48   32-16
  13  quejour                 29.31  35.43  6.11   50   32-18
  14  NoBrainCellGaming       29.22  34.71  5.48   88   49-39
- 15  Knochentroke            28.37  34.05  5.68   83   56-27
- 16  EVILBROCCOLI            28.20  35.28  7.08   22    16-6
- 17  [iS]BarscrewlSports     28.07  33.85  5.78   89   56-33
- 18  Vinagrito               27.91  34.30  6.38   37   22-15
- 19  Hrii3y                  27.42  33.79  6.37   43   29-14
- 20  ShhDontTalkToMe         27.41  34.27  6.86   28    19-9
+ 15  ShhDontTalkToMe         28.65  35.45  6.80   29    20-9
+ 16  Knochentroke            28.37  34.05  5.68   83   56-27
+ 17  EVILBROCCOLI            28.20  35.28  7.08   22    16-6
+ 18  [iS]BarscrewlSports     28.07  33.85  5.78   89   56-33
+ 19  Vinagrito               27.91  34.30  6.38   37   22-15
+ 20  Hrii3y                  27.42  33.79  6.37   43   29-14
  21  No_Air                  27.26  33.21  5.95   67   37-30
  22  [APM]Nekuodah           26.60  34.11  7.51   17    15-2
  23  CnArmor                 26.37  33.55  7.17   18    13-5
