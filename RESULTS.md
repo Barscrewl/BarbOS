@@ -44,7 +44,7 @@ Chronological prediction on the last 279 rated matches: Brier 0.184 vs 0.250 for
 
 Cutoff: 2026-09-15T00:00:00-07:00 (Pacific).
 
-Scanned **5,645** .sdfz files. Preserved **1,704** qualifying match entries. Rated **1,377**; excluded **327** pending review or because the result/layout/data is unsuitable.
+Scanned **5,648** .sdfz files. Preserved **1,707** qualifying match entries. Rated **1,377**; excluded **330** pending review or because the result/layout/data is unsuitable.
 
 Rated results: **595 human wins**, **782 AI wins**. Humans rated: **2,124**.
 
@@ -84,7 +84,7 @@ Every bonus/configuration uses a fixed seed, sigma=1. Non-anchor seeds are provi
 
 ## Data limits
 
-126 matches have stop/cheat signals. Signals require review and do not establish wrongdoing. Four damaged gzip replays were recovered as partial match entries and excluded. Four in-period zero-byte files have no readable roster or cache and appear only in scan_manifest.json. No actual admin cheating judgments have been entered.
+129 matches have stop/cheat signals. Signals require review and do not establish wrongdoing. Four damaged gzip replays were recovered as partial match entries and excluded. Four in-period zero-byte files have no readable roster or cache and appear only in scan_manifest.json. No actual admin cheating judgments have been entered.
 
 The owner supplied the shared discussion text after the first run. The primary output now implements human-only persistence and frozen versioned opponent seeds. The initial joint-learning run is preserved under data/calibration_baseline. Public ratings and code are published on GitHub; raw replay data remains local.
 
@@ -94,11 +94,11 @@ This is a custom anchored Plackett-Luce run, not BAR's official rating service o
 
 | Flag | Matches |
 |---|---:|
-| nondecisive_or_unknown_winner | 267 |
-| no_decisive_winner | 264 |
-| stop_or_cheat_signal_requires_review | 126 |
-| no_startplaying_packet | 114 |
-| shared_human_team_requires_model | 34 |
+| nondecisive_or_unknown_winner | 270 |
+| no_decisive_winner | 267 |
+| stop_or_cheat_signal_requires_review | 129 |
+| no_startplaying_packet | 116 |
+| shared_human_team_requires_model | 37 |
 | additional_ai_participants | 8 |
 | human_handicap_requires_model | 8 |
 | unsupported_team_layout | 7 |
