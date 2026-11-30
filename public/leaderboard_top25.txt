@@ -26,9 +26,9 @@
  24  Rhinehard               26.25  32.89  6.64   52   37-15
  25  Sinobi                  26.17  31.53  5.36  102   56-46
   ...
- 95  Mardock *               16.12  23.66  7.54    6     3-3
+ 96  Mardock *               16.14  23.66  7.52    6     3-3
   ...
-130  [SMRT]Felnious          11.71  19.07  7.36   22    6-16
+131  [SMRT]Felnious          11.71  19.07  7.36   22    6-16
 
-* Mardock: as if 15 games (real: 6) (sigma 7.54 = median of 15-game players)
+* Mardock: as if 15 games (real: 6) (sigma 7.52 = median of 15-game players)
 ```
