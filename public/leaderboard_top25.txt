@@ -16,11 +16,11 @@
  14  NoBrainCellGaming       29.22  34.71  5.48   88   49-39
  15  Knochentroke            29.12  34.75  5.63   86   57-29
  16  ShhDontTalkToMe         28.65  35.45  6.80   29    20-9
- 17  EVILBROCCOLI            28.20  35.28  7.08   22    16-6
- 18  [iS]BarscrewlSports     28.07  33.85  5.78   89   56-33
- 19  Hrii3y                  27.42  33.79  6.37   43   29-14
- 20  No_Air                  27.26  33.21  5.95   67   37-30
- 21  Vinagrito               27.22  33.55  6.34   38   22-16
+ 17  Vinagrito               28.59  34.89  6.31   39   23-16
+ 18  EVILBROCCOLI            28.20  35.28  7.08   22    16-6
+ 19  [iS]BarscrewlSports     28.07  33.85  5.78   89   56-33
+ 20  Hrii3y                  27.42  33.79  6.37   43   29-14
+ 21  No_Air                  27.26  33.21  5.95   67   37-30
  22  [APM]Nekuodah           26.60  34.11  7.51   17    15-2
  23  CnArmor                 26.37  33.55  7.17   18    13-5
  24  Rhinehard               26.25  32.89  6.64   52   37-15
@@ -28,7 +28,7 @@
   ...
  97  Mardock *               16.16  23.66  7.50    6     3-3
   ...
-132  [SMRT]Felnious          11.71  19.07  7.36   22    6-16
+133  [SMRT]Felnious          11.71  19.07  7.36   22    6-16
 
 * Mardock: as if 15 games (real: 6) (sigma 7.50 = median of 15-game players)
 ```
