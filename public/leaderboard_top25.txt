@@ -4,19 +4,19 @@
   2  Sinbearer               37.49  43.86  6.37   52   39-13
   3  Pyroglacious            36.62  43.01  6.39   54    45-9
   4  Dive                    35.80  40.17  4.37  168   99-69
-  5  [SMRT]SharpPencil       34.05  38.32  4.27  199  105-94
+  5  [SMRT]SharpPencil       34.50  38.76  4.26  200  106-94
   6  [Crd]MourningPhoenix    33.24  39.87  6.62   40   30-10
   7  KingBenjai              31.40  38.65  7.25   26    21-5
   8  [V]ic                   30.71  36.03  5.32  110   79-31
   9  [APM]erevos             30.62  37.40  6.78   33    25-8
  10  SK10                    30.19  37.07  6.88   33    26-7
- 11  Skullhead               29.41  35.80  6.40   43   27-16
- 12  FRODODOR                29.32  35.84  6.51   48   32-16
- 13  quejour                 29.31  35.43  6.11   50   32-18
- 14  NoBrainCellGaming       29.22  34.71  5.48   88   49-39
- 15  Knochentroke            29.12  34.75  5.63   86   57-29
- 16  ShhDontTalkToMe         28.65  35.45  6.80   29    20-9
- 17  Vinagrito               28.59  34.89  6.31   39   23-16
+ 11  Vinagrito               29.57  35.84  6.27   40   24-16
+ 12  Skullhead               29.41  35.80  6.40   43   27-16
+ 13  FRODODOR                29.32  35.84  6.51   48   32-16
+ 14  quejour                 29.31  35.43  6.11   50   32-18
+ 15  NoBrainCellGaming       29.22  34.71  5.48   88   49-39
+ 16  Knochentroke            29.12  34.75  5.63   86   57-29
+ 17  ShhDontTalkToMe         28.65  35.45  6.80   29    20-9
  18  EVILBROCCOLI            28.20  35.28  7.08   22    16-6
  19  [iS]BarscrewlSports     28.07  33.85  5.78   89   56-33
  20  Hrii3y                  27.42  33.79  6.37   43   29-14
@@ -26,9 +26,9 @@
  24  CnArmor                 26.37  33.55  7.17   18    13-5
  25  Rhinehard               26.25  32.89  6.64   52   37-15
   ...
- 96  Mardock *               16.12  23.66  7.54    6     3-3
+ 98  Mardock *               16.09  23.66  7.57    6     3-3
   ...
 134  [SMRT]Felnious          11.71  19.07  7.36   22    6-16
 
-* Mardock: as if 15 games (real: 6) (sigma 7.54 = median of 15-game players)
+* Mardock: as if 15 games (real: 6) (sigma 7.57 = median of 15-game players)
 ```
