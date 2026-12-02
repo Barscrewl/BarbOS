@@ -17,7 +17,7 @@
  15  Skullhead               29.30  35.63  6.32   45   28-17
  16  NoBrainCellGaming       29.22  34.71  5.48   88   49-39
  17  EVILBROCCOLI            29.03  35.92  6.90   25    18-7
- 18  ShhDontTalkToMe         28.87  35.56  6.70   31   21-10
+ 18  ShhDontTalkToMe         28.14  34.78  6.64   32   21-11
  19  [iS]BarscrewlSports     28.07  33.85  5.78   89   56-33
  20  No_Air                  27.92  33.76  5.85   70   39-31
  21  Hrii3y                  27.42  33.79  6.37   43   29-14
