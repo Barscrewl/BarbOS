@@ -26,9 +26,9 @@
  24  CnArmor                 26.37  33.55  7.17   18    13-5
  25  Rhinehard               26.25  32.89  6.64   52   37-15
   ...
-102  Mardock *               16.14  23.66  7.52    6     3-3
+102  Mardock *               16.16  23.66  7.50    6     3-3
   ...
 140  [SMRT]Felnious          11.71  19.07  7.36   22    6-16
 
-* Mardock: as if 15 games (real: 6) (sigma 7.52 = median of 15-game players)
+* Mardock: as if 15 games (real: 6) (sigma 7.50 = median of 15-game players)
 ```
