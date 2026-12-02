@@ -16,8 +16,8 @@
  14  NoBrainCellGaming       29.22  34.71  5.48   88   49-39
  15  Knochentroke            29.12  34.75  5.63   86   57-29
  16  EVILBROCCOLI            29.03  35.92  6.90   25    18-7
- 17  Vinagrito               29.02  35.01  5.99   49   27-22
- 18  ShhDontTalkToMe         28.87  35.56  6.70   31   21-10
+ 17  ShhDontTalkToMe         28.87  35.56  6.70   31   21-10
+ 18  Vinagrito               28.69  34.66  5.97   50   27-23
  19  [iS]BarscrewlSports     28.07  33.85  5.78   89   56-33
  20  No_Air                  27.60  33.53  5.93   68   38-30
  21  Hrii3y                  27.42  33.79  6.37   43   29-14
