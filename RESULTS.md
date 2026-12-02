@@ -44,7 +44,7 @@ Chronological prediction on the last 291 rated matches: Brier 0.192 vs 0.250 for
 
 Cutoff: 2026-09-15T00:00:00-07:00 (Pacific).
 
-Scanned **5,725** .sdfz files. Preserved **1,781** qualifying match entries. Rated **1,438**; excluded **343** pending review or because the result/layout/data is unsuitable.
+Scanned **5,726** .sdfz files. Preserved **1,782** qualifying match entries. Rated **1,438**; excluded **344** pending review or because the result/layout/data is unsuitable.
 
 Rated results: **618 human wins**, **820 AI wins**. Humans rated: **2,191**.
 
@@ -84,7 +84,7 @@ Every bonus/configuration uses a fixed seed, sigma=1. Non-anchor seeds are provi
 
 ## Data limits
 
-136 matches have stop/cheat signals. Signals require review and do not establish wrongdoing. Four damaged gzip replays were recovered as partial match entries and excluded. Four in-period zero-byte files have no readable roster or cache and appear only in scan_manifest.json. No actual admin cheating judgments have been entered.
+137 matches have stop/cheat signals. Signals require review and do not establish wrongdoing. Four damaged gzip replays were recovered as partial match entries and excluded. Four in-period zero-byte files have no readable roster or cache and appear only in scan_manifest.json. No actual admin cheating judgments have been entered.
 
 The owner supplied the shared discussion text after the first run. The primary output now implements human-only persistence and frozen versioned opponent seeds. The initial joint-learning run is preserved under data/calibration_baseline. Public ratings and code are published on GitHub; raw replay data remains local.
 
@@ -94,11 +94,11 @@ This is a custom anchored Plackett-Luce run, not BAR's official rating service o
 
 | Flag | Matches |
 |---|---:|
-| nondecisive_or_unknown_winner | 281 |
-| no_decisive_winner | 278 |
-| stop_or_cheat_signal_requires_review | 136 |
+| nondecisive_or_unknown_winner | 282 |
+| no_decisive_winner | 279 |
+| stop_or_cheat_signal_requires_review | 137 |
 | no_startplaying_packet | 122 |
-| shared_human_team_requires_model | 37 |
+| shared_human_team_requires_model | 38 |
 | additional_ai_participants | 8 |
 | human_handicap_requires_model | 8 |
 | unsupported_team_layout | 7 |
