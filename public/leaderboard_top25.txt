@@ -1,12 +1,12 @@
 ```
   #  Player                     OS     mu sigma    G     W-L
-  1  Aslan3                  41.77  48.12  6.35   56    51-5
+  1  Aslan3                  42.23  48.54  6.31   57    52-5
   2  Sinbearer               38.36  44.69  6.33   53   40-13
   3  Pyroglacious            36.62  43.01  6.39   54    45-9
   4  Dive                    35.80  40.17  4.37  168   99-69
   5  [SMRT]SharpPencil       35.52  39.72  4.20  205  110-95
   6  [Crd]MourningPhoenix    33.24  39.87  6.62   40   30-10
-  7  [V]ic                   31.89  37.14  5.25  113   82-31
+  7  [V]ic                   32.20  37.43  5.23  114   83-31
   8  [APM]erevos             31.44  38.17  6.73   34    26-8
   9  KingBenjai              31.40  38.65  7.25   26    21-5
  10  Vinagrito               31.37  37.16  5.79   55   31-24
@@ -20,15 +20,15 @@
  18  ShhDontTalkToMe         28.14  34.78  6.64   32   21-11
  19  [iS]BarscrewlSports     28.07  33.85  5.78   89   56-33
  20  No_Air                  27.92  33.76  5.85   70   39-31
- 21  Hrii3y                  27.42  33.79  6.37   43   29-14
- 22  [APM]Nekuodah           27.05  34.51  7.46   18    16-2
+ 21  [APM]Nekuodah           27.69  35.09  7.40   19    17-2
+ 22  Hrii3y                  27.42  33.79  6.37   43   29-14
  23  User_already_taken      26.42  33.71  7.29   16    11-5
  24  CnArmor                 26.37  33.55  7.17   18    13-5
  25  Rhinehard               26.25  32.89  6.64   52   37-15
   ...
- 95  Mardock *               16.91  24.38  7.47   11     6-5
+ 87  Mardock *               17.51  24.98  7.47   12     7-5
   ...
 143  [SMRT]Felnious          11.71  19.07  7.36   22    6-16
 
-* Mardock: as if 15 games (real: 11) (sigma 7.47 = median of 15-game players)
+* Mardock: as if 15 games (real: 12) (sigma 7.47 = median of 15-game players)
 ```
