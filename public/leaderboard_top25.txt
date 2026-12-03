@@ -28,7 +28,7 @@
   ...
 102  Mardock *               16.16  23.66  7.50    6     3-3
   ...
-140  [SMRT]Felnious          11.71  19.07  7.36   22    6-16
+141  [SMRT]Felnious          11.71  19.07  7.36   22    6-16
 
 * Mardock: as if 15 games (real: 6) (sigma 7.50 = median of 15-game players)
 ```
