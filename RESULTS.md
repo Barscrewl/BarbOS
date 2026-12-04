@@ -44,7 +44,7 @@ Chronological prediction on the last 301 rated matches: Brier 0.190 vs 0.250 for
 
 Cutoff: 2026-09-15T00:00:00-07:00 (Pacific).
 
-Scanned **5,783** .sdfz files. Preserved **1,838** qualifying match entries. Rated **1,488**; excluded **350** pending review or because the result/layout/data is unsuitable.
+Scanned **5,784** .sdfz files. Preserved **1,838** qualifying match entries. Rated **1,488**; excluded **350** pending review or because the result/layout/data is unsuitable.
 
 Rated results: **636 human wins**, **852 AI wins**. Humans rated: **2,248**.
 
