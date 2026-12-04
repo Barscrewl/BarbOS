@@ -2,9 +2,9 @@
 
 ## Primary ratings: all bots learn, +50 seeded 21 then varies (owner 2026-11-24)
 
-The published lists in public/ come from data/varying: every SMRTBARb bonus configuration's mu and sigma vary from match to match; +50 starts at mu 21, sigma 25/3 and varies too (fixed at 21/1 until 2026-11-24). Bots start from their seed mean (barbos-fixed-v2) with sigma 25/3. Rated **1,504** matches, **2,261** humans.
+The published lists in public/ come from data/varying: every SMRTBARb bonus configuration's mu and sigma vary from match to match; +50 starts at mu 21, sigma 25/3 and varies too (fixed at 21/1 until 2026-11-24). Bots start from their seed mean (barbos-fixed-v2) with sigma 25/3. Rated **1,505** matches, **2,263** humans.
 
-Chronological prediction on the last 301 rated matches: Brier 0.191 vs 0.250 for constant 50%; mean predicted human win 36.4%, observed 38.5%.
+Chronological prediction on the last 301 rated matches: Brier 0.190 vs 0.250 for constant 50%; mean predicted human win 36.3%, observed 38.5%.
 
 | Bonus | Match rating (mu-sigma) | mu | sigma | Matches | AI wins |
 |---:|---:|---:|---:|---:|---:|
@@ -22,7 +22,7 @@ Chronological prediction on the last 301 rated matches: Brier 0.191 vs 0.250 for
 | +51 | 16.20 | 24.50 | 8.30 | 1 | 0 |
 | +52 | 15.93 | 23.91 | 7.98 | 9 | 4 |
 | +53 | 16.78 | 24.94 | 8.16 | 6 | 1 |
-| +55 | 22.92 | 27.27 | 4.35 | 259 | 159 |
+| +55 | 23.23 | 27.58 | 4.35 | 260 | 160 |
 | +57 | 17.59 | 25.36 | 7.77 | 20 | 6 |
 | +58 | 20.41 | 28.45 | 8.05 | 8 | 6 |
 | +59 | 17.57 | 25.86 | 8.29 | 1 | 1 |
@@ -44,9 +44,9 @@ Chronological prediction on the last 301 rated matches: Brier 0.191 vs 0.250 for
 
 Cutoff: 2026-09-15T00:00:00-07:00 (Pacific).
 
-Scanned **5,786** .sdfz files. Preserved **1,840** qualifying match entries. Rated **1,490**; excluded **350** pending review or because the result/layout/data is unsuitable.
+Scanned **5,788** .sdfz files. Preserved **1,842** qualifying match entries. Rated **1,491**; excluded **351** pending review or because the result/layout/data is unsuitable.
 
-Rated results: **637 human wins**, **853 AI wins**. Humans rated: **2,252**.
+Rated results: **637 human wins**, **854 AI wins**. Humans rated: **2,254**.
 
 SMRTBARb +50 is fixed at **mu 21, sigma 1, match rating 20** for each of the eight seats. All rated entities connect to that anchor through the match graph. Human priors are mu 25, sigma 25/3; lobby PvP ratings are preserved as context, not used as BarbOS priors.
 
@@ -66,7 +66,7 @@ Every bonus/configuration uses a fixed seed, sigma=1. Non-anchor seeds are provi
 | +48 | 22.70 (fixed) | 23.70 | 1.00 | 1 | 0 |
 | +50 | 20.00 (fixed) | 21.00 | 1.00 | 561 | 325 |
 | +52 | 21.75 (fixed) | 22.75 | 1.00 | 9 | 4 |
-| +55 | 27.16 (fixed) | 28.16 | 1.00 | 259 | 159 |
+| +55 | 27.16 (fixed) | 28.16 | 1.00 | 260 | 160 |
 | +57 | 21.34 (fixed) | 22.34 | 1.00 | 20 | 6 |
 | +58 | 27.16 (fixed) | 28.16 | 1.00 | 8 | 6 |
 | +60 | 24.69 (fixed) | 25.69 | 1.00 | 214 | 114 |
@@ -84,7 +84,7 @@ Every bonus/configuration uses a fixed seed, sigma=1. Non-anchor seeds are provi
 
 ## Data limits
 
-141 matches have stop/cheat signals. Signals require review and do not establish wrongdoing. Four damaged gzip replays were recovered as partial match entries and excluded. Four in-period zero-byte files have no readable roster or cache and appear only in scan_manifest.json. No actual admin cheating judgments have been entered.
+142 matches have stop/cheat signals. Signals require review and do not establish wrongdoing. Four damaged gzip replays were recovered as partial match entries and excluded. Four in-period zero-byte files have no readable roster or cache and appear only in scan_manifest.json. No actual admin cheating judgments have been entered.
 
 The owner supplied the shared discussion text after the first run. The primary output now implements human-only persistence and frozen versioned opponent seeds. The initial joint-learning run is preserved under data/calibration_baseline. Public ratings and code are published on GitHub; raw replay data remains local.
 
@@ -94,11 +94,11 @@ This is a custom anchored Plackett-Luce run, not BAR's official rating service o
 
 | Flag | Matches |
 |---|---:|
-| nondecisive_or_unknown_winner | 287 |
-| no_decisive_winner | 284 |
-| stop_or_cheat_signal_requires_review | 141 |
-| no_startplaying_packet | 125 |
-| shared_human_team_requires_model | 38 |
+| nondecisive_or_unknown_winner | 288 |
+| no_decisive_winner | 285 |
+| stop_or_cheat_signal_requires_review | 142 |
+| no_startplaying_packet | 126 |
+| shared_human_team_requires_model | 39 |
 | additional_ai_participants | 8 |
 | human_handicap_requires_model | 8 |
 | unsupported_team_layout | 7 |
@@ -112,7 +112,7 @@ Counts overlap: a match may have several flags.
 
 ## Forward evaluation
 
-Seeds were calibrated on 630 earlier eligible matches; 839 later matches were predicted before their human rating updates.
+Seeds were calibrated on 630 earlier eligible matches; 840 later matches were predicted before their human rating updates.
 
 Mean predicted human win probability: 52.3%; observed human wins: 40.4%. Brier score: 0.292, versus 0.250 for constant 50% predictions (lower is better).
 
