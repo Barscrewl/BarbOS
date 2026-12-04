@@ -2,9 +2,9 @@
 
 ## Primary ratings: all bots learn, +50 seeded 21 then varies (owner 2026-11-24)
 
-The published lists in public/ come from data/varying: every SMRTBARb bonus configuration's mu and sigma vary from match to match; +50 starts at mu 21, sigma 25/3 and varies too (fixed at 21/1 until 2026-11-24). Bots start from their seed mean (barbos-fixed-v2) with sigma 25/3. Rated **1,479** matches, **2,229** humans.
+The published lists in public/ come from data/varying: every SMRTBARb bonus configuration's mu and sigma vary from match to match; +50 starts at mu 21, sigma 25/3 and varies too (fixed at 21/1 until 2026-11-24). Bots start from their seed mean (barbos-fixed-v2) with sigma 25/3. Rated **1,480** matches, **2,232** humans.
 
-Chronological prediction on the last 296 rated matches: Brier 0.195 vs 0.250 for constant 50%; mean predicted human win 38.0%, observed 40.5%.
+Chronological prediction on the last 296 rated matches: Brier 0.195 vs 0.250 for constant 50%; mean predicted human win 37.8%, observed 40.2%.
 
 | Bonus | Match rating (mu-sigma) | mu | sigma | Matches | AI wins |
 |---:|---:|---:|---:|---:|---:|
@@ -18,7 +18,7 @@ Chronological prediction on the last 296 rated matches: Brier 0.195 vs 0.250 for
 | +40 | 12.15 | 19.84 | 7.69 | 20 | 4 |
 | +45 | 16.61 | 23.89 | 7.29 | 28 | 13 |
 | +48 | 14.45 | 22.73 | 8.28 | 1 | 0 |
-| +50 | 23.31 | 26.76 | 3.45 | 540 | 309 |
+| +50 | 23.43 | 26.89 | 3.45 | 541 | 310 |
 | +51 | 16.20 | 24.50 | 8.30 | 1 | 0 |
 | +52 | 15.93 | 23.91 | 7.98 | 9 | 4 |
 | +53 | 16.78 | 24.94 | 8.16 | 6 | 1 |
@@ -44,9 +44,9 @@ Chronological prediction on the last 296 rated matches: Brier 0.195 vs 0.250 for
 
 Cutoff: 2026-09-15T00:00:00-07:00 (Pacific).
 
-Scanned **5,758** .sdfz files. Preserved **1,813** qualifying match entries. Rated **1,465**; excluded **348** pending review or because the result/layout/data is unsuitable.
+Scanned **5,759** .sdfz files. Preserved **1,814** qualifying match entries. Rated **1,466**; excluded **348** pending review or because the result/layout/data is unsuitable.
 
-Rated results: **630 human wins**, **835 AI wins**. Humans rated: **2,220**.
+Rated results: **630 human wins**, **836 AI wins**. Humans rated: **2,223**.
 
 SMRTBARb +50 is fixed at **mu 21, sigma 1, match rating 20** for each of the eight seats. All rated entities connect to that anchor through the match graph. Human priors are mu 25, sigma 25/3; lobby PvP ratings are preserved as context, not used as BarbOS priors.
 
@@ -64,7 +64,7 @@ Every bonus/configuration uses a fixed seed, sigma=1. Non-anchor seeds are provi
 | +40 | 21.51 (fixed) | 22.51 | 1.00 | 20 | 4 |
 | +45 | 21.21 (fixed) | 22.21 | 1.00 | 28 | 13 |
 | +48 | 22.70 (fixed) | 23.70 | 1.00 | 1 | 0 |
-| +50 | 20.00 (fixed) | 21.00 | 1.00 | 540 | 309 |
+| +50 | 20.00 (fixed) | 21.00 | 1.00 | 541 | 310 |
 | +52 | 21.75 (fixed) | 22.75 | 1.00 | 9 | 4 |
 | +55 | 27.16 (fixed) | 28.16 | 1.00 | 257 | 158 |
 | +57 | 21.34 (fixed) | 22.34 | 1.00 | 20 | 6 |
@@ -112,9 +112,9 @@ Counts overlap: a match may have several flags.
 
 ## Forward evaluation
 
-Seeds were calibrated on 630 earlier eligible matches; 814 later matches were predicted before their human rating updates.
+Seeds were calibrated on 630 earlier eligible matches; 815 later matches were predicted before their human rating updates.
 
-Mean predicted human win probability: 52.3%; observed human wins: 40.8%. Brier score: 0.293, versus 0.250 for constant 50% predictions (lower is better).
+Mean predicted human win probability: 52.3%; observed human wins: 40.7%. Brier score: 0.293, versus 0.250 for constant 50% predictions (lower is better).
 
 4 heldout matches used at least one uncalibrated default seed. Detailed evaluation by map, configuration, team size and probability bin is in data/prediction_evaluation.json.
 
