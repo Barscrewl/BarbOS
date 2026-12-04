@@ -12,10 +12,10 @@
  10  Vinagrito               31.37  37.16  5.79   55   31-24
  11  quejour                 30.26  36.33  6.07   51   33-18
  12  SK10                    30.19  37.07  6.88   33    26-7
- 13  Knochentroke            29.72  35.22  5.51   90   59-31
- 14  FRODODOR                29.32  35.84  6.51   48   32-16
- 15  Skullhead               29.30  35.63  6.32   45   28-17
- 16  NoBrainCellGaming       29.22  34.71  5.48   88   49-39
+ 13  NoBrainCellGaming       29.95  35.41  5.46   89   50-39
+ 14  Knochentroke            29.72  35.22  5.51   90   59-31
+ 15  FRODODOR                29.32  35.84  6.51   48   32-16
+ 16  Skullhead               29.30  35.63  6.32   45   28-17
  17  EVILBROCCOLI            29.03  35.92  6.90   25    18-7
  18  ShhDontTalkToMe         28.14  34.78  6.64   32   21-11
  19  [iS]BarscrewlSports     28.07  33.85  5.78   89   56-33
