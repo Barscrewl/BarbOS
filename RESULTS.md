@@ -2,7 +2,7 @@
 
 ## Primary ratings: all bots learn, +50 seeded 21 then varies (owner 2026-11-24)
 
-The published lists in public/ come from data/varying: every SMRTBARb bonus configuration's mu and sigma vary from match to match; +50 starts at mu 21, sigma 25/3 and varies too (fixed at 21/1 until 2026-11-24). Bots start from their seed mean (barbos-fixed-v2) with sigma 25/3. Rated **1,617** matches, **2,355** humans.
+The published lists in public/ come from data/varying: every SMRTBARb bonus configuration's mu and sigma vary from match to match; +50 starts at mu 21, sigma 25/3 and varies too (fixed at 21/1 until 2026-11-24). Bots start from their seed mean (barbos-fixed-v2) with sigma 25/3. Rated **1,618** matches, **2,355** humans.
 
 Chronological prediction on the last 324 rated matches: Brier 0.183 vs 0.250 for constant 50%; mean predicted human win 33.9%, observed 35.2%.
 
@@ -25,7 +25,7 @@ Chronological prediction on the last 324 rated matches: Brier 0.183 vs 0.250 for
 | +55 | 24.45 | 28.75 | 4.30 | 269 | 168 |
 | +57 | 17.05 | 24.77 | 7.72 | 23 | 6 |
 | +58 | 20.41 | 28.45 | 8.05 | 8 | 6 |
-| +59 | 17.38 | 25.65 | 8.27 | 2 | 1 |
+| +59 | 17.26 | 25.52 | 8.26 | 3 | 1 |
 | +60 | 23.17 | 27.66 | 4.48 | 225 | 120 |
 | +62 | 16.37 | 24.41 | 8.03 | 7 | 3 |
 | +63 | 13.47 | 21.59 | 8.12 | 9 | 1 |
@@ -44,7 +44,7 @@ Chronological prediction on the last 324 rated matches: Brier 0.183 vs 0.250 for
 
 Cutoff: 2026-09-15T00:00:00-07:00 (Pacific).
 
-Scanned **5,919** .sdfz files. Preserved **1,971** qualifying match entries. Rated **1,602**; excluded **369** pending review or because the result/layout/data is unsuitable.
+Scanned **5,920** .sdfz files. Preserved **1,972** qualifying match entries. Rated **1,602**; excluded **370** pending review or because the result/layout/data is unsuitable.
 
 Rated results: **679 human wins**, **923 AI wins**. Humans rated: **2,347**.
 
