@@ -2,9 +2,9 @@
 
 ## Primary ratings: all bots learn, +50 seeded 21 then varies (owner 2026-11-24)
 
-The published lists in public/ come from data/varying: every SMRTBARb bonus configuration's mu and sigma vary from match to match; +50 starts at mu 21, sigma 25/3 and varies too (fixed at 21/1 until 2026-11-24). Bots start from their seed mean (barbos-fixed-v2) with sigma 25/3. Rated **1,629** matches, **2,366** humans.
+The published lists in public/ come from data/varying: every SMRTBARb bonus configuration's mu and sigma vary from match to match; +50 starts at mu 21, sigma 25/3 and varies too (fixed at 21/1 until 2026-11-24). Bots start from their seed mean (barbos-fixed-v2) with sigma 25/3. Rated **1,630** matches, **2,367** humans.
 
-Chronological prediction on the last 326 rated matches: Brier 0.180 vs 0.250 for constant 50%; mean predicted human win 33.7%, observed 36.5%.
+Chronological prediction on the last 326 rated matches: Brier 0.180 vs 0.250 for constant 50%; mean predicted human win 33.9%, observed 36.8%.
 
 | Bonus | Match rating (mu-sigma) | mu | sigma | Matches | AI wins |
 |---:|---:|---:|---:|---:|---:|
@@ -35,6 +35,7 @@ Chronological prediction on the last 326 rated matches: Brier 0.180 vs 0.250 for
 | +69 | 16.10 | 24.26 | 8.16 | 4 | 2 |
 | +70 | 20.76 | 27.79 | 7.04 | 38 | 22 |
 | +75 | 20.40 | 27.91 | 7.52 | 22 | 11 |
+| +79 | 16.43 | 24.74 | 8.31 | 1 | 0 |
 | +80 | 18.86 | 26.67 | 7.81 | 12 | 6 |
 | +85 | 14.21 | 22.22 | 8.02 | 9 | 2 |
 | +90 | 18.09 | 26.26 | 8.17 | 4 | 2 |
@@ -45,7 +46,7 @@ Chronological prediction on the last 326 rated matches: Brier 0.180 vs 0.250 for
 
 Cutoff: 2026-09-15T00:00:00-07:00 (Pacific).
 
-Scanned **5,944** .sdfz files. Preserved **1,996** qualifying match entries. Rated **1,610**; excluded **386** pending review or because the result/layout/data is unsuitable.
+Scanned **5,945** .sdfz files. Preserved **1,997** qualifying match entries. Rated **1,610**; excluded **387** pending review or because the result/layout/data is unsuitable.
 
 Rated results: **685 human wins**, **925 AI wins**. Humans rated: **2,356**.
 
