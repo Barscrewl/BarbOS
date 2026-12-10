@@ -1,4 +1,5 @@
 ﻿entity_type,name,bonus_percent,ai_name,ai_version,profile,account_id,names,mu,sigma,match_rating,leaderboard_rating,games,wins,losses,fixed,seed_status,seed_version
+AI bonus,SMRTBARb +0,0.0,SMRTBARb,unknown,unknown,,SMRTBARb +0,25.180710060665145,8.31749477616485,16.863215284500296,0.22822573217059627,1,1,0,False,uncalibrated_default_prior,barbos-fixed-v2
 AI bonus,SMRTBARb +10,10.0,SMRTBARb,unknown,unknown,,SMRTBARb +10,22.867895102653414,8.288978923837382,14.578916178816032,-1.9990416688587302,1,0,1,False,provisional_full_data_estimate,barbos-fixed-v2
 AI bonus,SMRTBARb +15,15.0,SMRTBARb,unknown,unknown,,SMRTBARb +15,26.968026249222497,8.288248402244484,18.679777846978013,2.1032810424890442,1,1,0,False,provisional_full_data_estimate,barbos-fixed-v2
 AI bonus,SMRTBARb +20,20.0,SMRTBARb,unknown,unknown,,SMRTBARb +20,23.753252301373454,8.28993601856373,15.463316282809725,-1.1165557543177336,1,0,1,False,,barbos-fixed-v2
@@ -9,7 +10,7 @@ AI bonus,SMRTBARb +39,39.0,SMRTBARb,unknown,unknown,,SMRTBARb +39,24.91377504638
 AI bonus,SMRTBARb +40,40.0,SMRTBARb,unknown,unknown,,SMRTBARb +40,19.836441088070583,7.691400531683557,12.145040556387025,-3.2377605069800914,20,4,16,False,provisional_training_estimate,barbos-fixed-v2
 AI bonus,SMRTBARb +45,45.0,SMRTBARb,unknown,unknown,,SMRTBARb +45,23.378597473873434,7.257444549190938,16.121152924682498,1.6062638263006193,29,13,16,False,provisional_training_estimate,barbos-fixed-v2
 AI bonus,SMRTBARb +48,48.0,SMRTBARb,unknown,unknown,,SMRTBARb +48,22.729640521064823,8.282539723006892,14.447100798057932,-2.1179786479558516,1,0,1,False,provisional_training_estimate,barbos-fixed-v2
-AI bonus,SMRTBARb +50,50.0,SMRTBARb,unknown,unknown,,SMRTBARb +50,27.526769760659203,3.2906642676492814,24.236105493009923,17.65477695771136,648,379,269,False,owner_anchor,barbos-fixed-v2
+AI bonus,SMRTBARb +50,50.0,SMRTBARb,unknown,unknown,,SMRTBARb +50,27.554963129746294,3.2907183923974244,24.26424473734887,17.682807952554022,649,380,269,False,owner_anchor,barbos-fixed-v2
 AI bonus,SMRTBARb +51,51.0,SMRTBARb,unknown,unknown,,SMRTBARb +51,24.50093654855576,8.29760589926182,16.20333064929394,-0.3918811492297003,1,0,1,False,,barbos-fixed-v2
 AI bonus,SMRTBARb +52,52.0,SMRTBARb,unknown,unknown,,SMRTBARb +52,23.910368732783503,7.981862797118756,15.928505935664747,-0.03521965857276399,9,4,5,False,provisional_training_estimate,barbos-fixed-v2
 AI bonus,SMRTBARb +53,53.0,SMRTBARb,unknown,unknown,,SMRTBARb +53,24.939200164936654,8.163390018326503,16.77581014661015,0.4490301099571461,6,1,5,False,,barbos-fixed-v2
