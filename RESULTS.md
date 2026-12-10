@@ -2,9 +2,9 @@
 
 ## Primary ratings: all bots learn, +50 seeded 21 then varies (owner 2026-11-24)
 
-The published lists in public/ come from data/varying: every SMRTBARb bonus configuration's mu and sigma vary from match to match; +50 starts at mu 21, sigma 25/3 and varies too (fixed at 21/1 until 2026-11-24). Bots start from their seed mean (barbos-fixed-v2) with sigma 25/3. Rated **1,625** matches, **2,361** humans.
+The published lists in public/ come from data/varying: every SMRTBARb bonus configuration's mu and sigma vary from match to match; +50 starts at mu 21, sigma 25/3 and varies too (fixed at 21/1 until 2026-11-24). Bots start from their seed mean (barbos-fixed-v2) with sigma 25/3. Rated **1,626** matches, **2,363** humans.
 
-Chronological prediction on the last 325 rated matches: Brier 0.179 vs 0.250 for constant 50%; mean predicted human win 33.7%, observed 35.7%.
+Chronological prediction on the last 326 rated matches: Brier 0.179 vs 0.250 for constant 50%; mean predicted human win 33.8%, observed 35.9%.
 
 | Bonus | Match rating (mu-sigma) | mu | sigma | Matches | AI wins |
 |---:|---:|---:|---:|---:|---:|
@@ -26,7 +26,7 @@ Chronological prediction on the last 325 rated matches: Brier 0.179 vs 0.250 for
 | +57 | 17.05 | 24.77 | 7.72 | 23 | 6 |
 | +58 | 20.41 | 28.45 | 8.05 | 8 | 6 |
 | +59 | 18.91 | 27.06 | 8.15 | 6 | 3 |
-| +60 | 23.49 | 27.97 | 4.48 | 226 | 121 |
+| +60 | 23.14 | 27.61 | 4.47 | 227 | 121 |
 | +62 | 16.37 | 24.41 | 8.03 | 7 | 3 |
 | +63 | 13.47 | 21.59 | 8.12 | 9 | 1 |
 | +65 | 22.69 | 28.62 | 5.93 | 90 | 54 |
@@ -44,9 +44,9 @@ Chronological prediction on the last 325 rated matches: Brier 0.179 vs 0.250 for
 
 Cutoff: 2026-09-15T00:00:00-07:00 (Pacific).
 
-Scanned **5,928** .sdfz files. Preserved **1,980** qualifying match entries. Rated **1,606**; excluded **374** pending review or because the result/layout/data is unsuitable.
+Scanned **5,930** .sdfz files. Preserved **1,982** qualifying match entries. Rated **1,607**; excluded **375** pending review or because the result/layout/data is unsuitable.
 
-Rated results: **682 human wins**, **924 AI wins**. Humans rated: **2,351**.
+Rated results: **683 human wins**, **924 AI wins**. Humans rated: **2,353**.
 
 SMRTBARb +50 is fixed at **mu 21, sigma 1, match rating 20** for each of the eight seats. All rated entities connect to that anchor through the match graph. Human priors are mu 25, sigma 25/3; lobby PvP ratings are preserved as context, not used as BarbOS priors.
 
@@ -69,7 +69,7 @@ Every bonus/configuration uses a fixed seed, sigma=1. Non-anchor seeds are provi
 | +55 | 27.16 (fixed) | 28.16 | 1.00 | 271 | 168 |
 | +57 | 21.34 (fixed) | 22.34 | 1.00 | 23 | 6 |
 | +58 | 27.16 (fixed) | 28.16 | 1.00 | 8 | 6 |
-| +60 | 24.69 (fixed) | 25.69 | 1.00 | 226 | 121 |
+| +60 | 24.69 (fixed) | 25.69 | 1.00 | 227 | 121 |
 | +62 | 24.41 (fixed) | 25.41 | 1.00 | 7 | 3 |
 | +63 | 21.24 (fixed) | 22.24 | 1.00 | 9 | 1 |
 | +65 | 27.95 (fixed) | 28.95 | 1.00 | 90 | 54 |
@@ -94,8 +94,8 @@ This is a custom anchored Plackett-Luce run, not BAR's official rating service o
 
 | Flag | Matches |
 |---|---:|
-| nondecisive_or_unknown_winner | 302 |
-| no_decisive_winner | 299 |
+| nondecisive_or_unknown_winner | 303 |
+| no_decisive_winner | 300 |
 | stop_or_cheat_signal_requires_review | 155 |
 | no_startplaying_packet | 135 |
 | shared_human_team_requires_model | 42 |
@@ -112,9 +112,9 @@ Counts overlap: a match may have several flags.
 
 ## Forward evaluation
 
-Seeds were calibrated on 630 earlier eligible matches; 955 later matches were predicted before their human rating updates.
+Seeds were calibrated on 630 earlier eligible matches; 956 later matches were predicted before their human rating updates.
 
-Mean predicted human win probability: 53.3%; observed human wins: 40.2%. Brier score: 0.289, versus 0.250 for constant 50% predictions (lower is better).
+Mean predicted human win probability: 53.3%; observed human wins: 40.3%. Brier score: 0.289, versus 0.250 for constant 50% predictions (lower is better).
 
 4 heldout matches used at least one uncalibrated default seed. Detailed evaluation by map, configuration, team size and probability bin is in data/prediction_evaluation.json.
 
