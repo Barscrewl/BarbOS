@@ -4,7 +4,7 @@
   2  Sinbearer               40.55  46.77  6.22   56   43-13
   3  Dive                    38.20  42.34  4.13  199  125-74
   4  Pyroglacious            38.08  44.35  6.27   67    58-9
-  5  [SMRT]SharpPencil       35.39  39.52  4.13  211  112-99
+  5  [SMRT]SharpPencil       35.15  39.28  4.13  212 112-100
   6  Knochentroke            34.53  39.48  4.96  122   81-41
   7  quejour                 33.76  39.22  5.47   83   60-23
   8  [Crd]MourningPhoenix    33.24  39.87  6.62   40   30-10
@@ -24,7 +24,7 @@
  22  [APM]Nekuodah           28.05  35.42  7.37   20    18-2
  23  Rhinehard               26.93  33.33  6.40   66   48-18
  24  BeyondAllNoobies        26.47  33.33  6.86   22    13-9
- 25  User_already_taken      26.42  33.71  7.29   16    11-5
+ 25  eumelbeumel             26.22  32.37  6.14   53   37-16
   ...
  38  Mardock                 24.12  31.08  6.96   23    16-7
   ...
