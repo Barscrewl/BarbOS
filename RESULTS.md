@@ -46,7 +46,7 @@ Chronological prediction on the last 334 rated matches: Brier 0.180 vs 0.250 for
 
 Cutoff: 2026-09-15T00:00:00-07:00 (Pacific).
 
-Scanned **5,989** .sdfz files. Preserved **2,041** qualifying match entries. Rated **1,644**; excluded **397** pending review or because the result/layout/data is unsuitable.
+Scanned **5,990** .sdfz files. Preserved **2,042** qualifying match entries. Rated **1,644**; excluded **398** pending review or because the result/layout/data is unsuitable.
 
 Rated results: **703 human wins**, **941 AI wins**. Humans rated: **2,390**.
 
@@ -87,7 +87,7 @@ Every bonus/configuration uses a fixed seed, sigma=1. Non-anchor seeds are provi
 
 ## Data limits
 
-168 matches have stop/cheat signals. Signals require review and do not establish wrongdoing. Four damaged gzip replays were recovered as partial match entries and excluded. Four in-period zero-byte files have no readable roster or cache and appear only in scan_manifest.json. No actual admin cheating judgments have been entered.
+169 matches have stop/cheat signals. Signals require review and do not establish wrongdoing. Four damaged gzip replays were recovered as partial match entries and excluded. Four in-period zero-byte files have no readable roster or cache and appear only in scan_manifest.json. No actual admin cheating judgments have been entered.
 
 The owner supplied the shared discussion text after the first run. The primary output now implements human-only persistence and frozen versioned opponent seeds. The initial joint-learning run is preserved under data/calibration_baseline. Public ratings and code are published on GitHub; raw replay data remains local.
 
@@ -99,7 +99,7 @@ This is a custom anchored Plackett-Luce run, not BAR's official rating service o
 |---|---:|
 | nondecisive_or_unknown_winner | 319 |
 | no_decisive_winner | 316 |
-| stop_or_cheat_signal_requires_review | 168 |
+| stop_or_cheat_signal_requires_review | 169 |
 | no_startplaying_packet | 143 |
 | shared_human_team_requires_model | 42 |
 | additional_ai_participants | 8 |
