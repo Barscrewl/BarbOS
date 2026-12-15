@@ -201,6 +201,17 @@ def extract(args):
     if not decisions_path.exists():dump(decisions_path,{})
     print(json.dumps(metadata,indent=2),flush=True)
 
+# Owner 2026-12-14: lobbies with the build range modoption (multiplier_builddistance) at 1.3x or more stay in matches.json but are
+# left out of every rating. 1.2x (common in Sep-Oct lobbies) still counts. include_despite_automatic_flags clears it for one match.
+BUILD_RANGE_EXCLUDE_AT=1.3
+def build_range_multiplier(m):
+    v=((m.get('settings') or {}).get('modoptions') or {}).get('multiplier_builddistance')
+    try:return float(v) if v not in (None,'') else 1.0
+    except (TypeError,ValueError):return None
+def nonstandard_build_range(m):
+    v=build_range_multiplier(m)
+    return v is None or v>=BUILD_RANGE_EXCLUDE_AT-1e-9 or v<1-1e-9
+
 def effective(m,decisions):
     review=m['review']|decisions.get(m['match_id'],{})
     if review['override_result'] not in (None,'human_win','ai_win','unknown'):raise ValueError('Invalid result override for '+m['match_id'])
@@ -216,8 +227,9 @@ def effective(m,decisions):
     if review['admin_thinks_cheated'] is True and not corrected:flags.append('admin_cheated_without_corrected_outcome')
     if corrected in ('human_win','ai_win'):
         flags=[f for f in flags if f not in ('no_decisive_winner','nondecisive_or_unknown_winner','conflicting_gameover_reports','trailer_packet_winner_disagreement','cache_winner_disagreement','stop_or_cheat_signal_requires_review')]
+    if nonstandard_build_range(m):flags.append('nonstandard_build_range')
     if review['include_despite_automatic_flags']:
-        flags=[f for f in flags if f not in ('stop_or_cheat_signal_requires_review','cache_winner_disagreement')]
+        flags=[f for f in flags if f not in ('stop_or_cheat_signal_requires_review','cache_winner_disagreement','nonstandard_build_range')]
     if result not in ('human_win','ai_win'):flags.append('unknown_result')
     return result,sorted(set(flags)),review
 

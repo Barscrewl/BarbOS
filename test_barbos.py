@@ -61,4 +61,12 @@ class PipelineTests(unittest.TestCase):
             self.assertIn('compression_integrity_error',match['automatic_flags'])
             self.assertIn('compression_integrity_error',barbos.effective(match,{})[1])
 
+    def test_build_range_13_is_excluded_but_12_is_rated(self):
+        def m(v):
+            return {'match_id':'b','review':dict(admin_thinks_cheated=None,exclude_from_processing=False,include_despite_automatic_flags=False,override_result=None),'automatic_flags':[],'observed_outcome':{'result':'human_win'},'settings':{'modoptions':{'multiplier_builddistance':v}}}
+        self.assertIn('nonstandard_build_range',barbos.effective(m('1.3'),{})[1])
+        self.assertIn('nonstandard_build_range',barbos.effective(m('2'),{})[1])
+        self.assertEqual(barbos.effective(m('1.2'),{})[1],[])
+        self.assertEqual(barbos.effective(m('1'),{})[1],[])
+        self.assertEqual(barbos.effective(m('1.3'),{'b':{'include_despite_automatic_flags':True}})[1],[])
 if __name__=='__main__':unittest.main()
