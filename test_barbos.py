@@ -73,4 +73,11 @@ class PipelineTests(unittest.TestCase):
         self.assertIn('nonstandard_build_range',barbos.effective(new,{})[1])
         new['settings']['modoptions']['multiplier_builddistance']='1'
         self.assertEqual(barbos.effective(new,{})[1],[])
+
+    def test_nukes_disabled_is_excluded(self):
+        def m(v):
+            return {'match_id':'n','started_at_utc':'2026-12-15T10:00:00+00:00','review':dict(admin_thinks_cheated=None,exclude_from_processing=False,include_despite_automatic_flags=False,override_result=None),'automatic_flags':[],'observed_outcome':{'result':'ai_win'},'settings':{'modoptions':{'unit_restrictions_nonukes':v}}}
+        self.assertEqual(barbos.effective(m('1'),{})[1],['nukes_disabled'])
+        self.assertEqual(barbos.effective(m('0'),{})[1],[])
+        self.assertEqual(barbos.effective(m('1'),{'n':{'include_despite_automatic_flags':True}})[1],[])
 if __name__=='__main__':unittest.main()

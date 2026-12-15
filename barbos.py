@@ -217,6 +217,12 @@ def nonstandard_build_range(m):
     except (KeyError,TypeError,ValueError):strict=True
     return strict and abs(v-1)>1e-9
 
+# Owner 2026-12-15: games with nuclear missiles disabled (modoption unit_restrictions_nonukes=1) stay in matches.json but are left
+# out of every rating. include_despite_automatic_flags clears it for one match.
+def nukes_disabled(m):
+    v=((m.get('settings') or {}).get('modoptions') or {}).get('unit_restrictions_nonukes')
+    return str(v).strip().lower() in ('1','true')
+
 def effective(m,decisions):
     review=m['review']|decisions.get(m['match_id'],{})
     if review['override_result'] not in (None,'human_win','ai_win','unknown'):raise ValueError('Invalid result override for '+m['match_id'])
@@ -233,8 +239,9 @@ def effective(m,decisions):
     if corrected in ('human_win','ai_win'):
         flags=[f for f in flags if f not in ('no_decisive_winner','nondecisive_or_unknown_winner','conflicting_gameover_reports','trailer_packet_winner_disagreement','cache_winner_disagreement','stop_or_cheat_signal_requires_review')]
     if nonstandard_build_range(m):flags.append('nonstandard_build_range')
+    if nukes_disabled(m):flags.append('nukes_disabled')
     if review['include_despite_automatic_flags']:
-        flags=[f for f in flags if f not in ('stop_or_cheat_signal_requires_review','cache_winner_disagreement','nonstandard_build_range')]
+        flags=[f for f in flags if f not in ('stop_or_cheat_signal_requires_review','cache_winner_disagreement','nonstandard_build_range','nukes_disabled')]
     if result not in ('human_win','ai_win'):flags.append('unknown_result')
     return result,sorted(set(flags)),review
 
