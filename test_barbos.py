@@ -63,10 +63,14 @@ class PipelineTests(unittest.TestCase):
 
     def test_build_range_13_is_excluded_but_12_is_rated(self):
         def m(v):
-            return {'match_id':'b','review':dict(admin_thinks_cheated=None,exclude_from_processing=False,include_despite_automatic_flags=False,override_result=None),'automatic_flags':[],'observed_outcome':{'result':'human_win'},'settings':{'modoptions':{'multiplier_builddistance':v}}}
+            return {'match_id':'b','started_at_utc':'2026-10-01T00:00:00+00:00','review':dict(admin_thinks_cheated=None,exclude_from_processing=False,include_despite_automatic_flags=False,override_result=None),'automatic_flags':[],'observed_outcome':{'result':'human_win'},'settings':{'modoptions':{'multiplier_builddistance':v}}}
         self.assertIn('nonstandard_build_range',barbos.effective(m('1.3'),{})[1])
         self.assertIn('nonstandard_build_range',barbos.effective(m('2'),{})[1])
         self.assertEqual(barbos.effective(m('1.2'),{})[1],[])
         self.assertEqual(barbos.effective(m('1'),{})[1],[])
         self.assertEqual(barbos.effective(m('1.3'),{'b':{'include_despite_automatic_flags':True}})[1],[])
+        new=m('1.2');new['started_at_utc']='2026-12-15T10:00:00+00:00'
+        self.assertIn('nonstandard_build_range',barbos.effective(new,{})[1])
+        new['settings']['modoptions']['multiplier_builddistance']='1'
+        self.assertEqual(barbos.effective(new,{})[1],[])
 if __name__=='__main__':unittest.main()

@@ -201,16 +201,21 @@ def extract(args):
     if not decisions_path.exists():dump(decisions_path,{})
     print(json.dumps(metadata,indent=2),flush=True)
 
-# Owner 2026-12-14: lobbies with the build range modoption (multiplier_builddistance) at 1.3x or more stay in matches.json but are
-# left out of every rating. 1.2x (common in Sep-Oct lobbies) still counts. include_despite_automatic_flags clears it for one match.
+# Owner 2026-12-14/15: lobbies with a non-standard build range (modoption multiplier_builddistance) stay in matches.json but are
+# left out of every rating. Games started from BUILD_RANGE_STRICT_FROM on: anything but 1x. Older games: 1.3x or more only, so the
+# legacy 1.2x lobbies (Sep 15 - Oct 12) keep counting. include_despite_automatic_flags clears it for one match.
 BUILD_RANGE_EXCLUDE_AT=1.3
+BUILD_RANGE_STRICT_FROM=dt.datetime(2026,12,14,8,0,tzinfo=dt.timezone.utc)  # 2026-12-14 00:00 Pacific
 def build_range_multiplier(m):
     v=((m.get('settings') or {}).get('modoptions') or {}).get('multiplier_builddistance')
     try:return float(v) if v not in (None,'') else 1.0
     except (TypeError,ValueError):return None
 def nonstandard_build_range(m):
     v=build_range_multiplier(m)
-    return v is None or v>=BUILD_RANGE_EXCLUDE_AT-1e-9 or v<1-1e-9
+    if v is None or v<1-1e-9 or v>=BUILD_RANGE_EXCLUDE_AT-1e-9:return True
+    try:strict=dt.datetime.fromisoformat(m['started_at_utc'])>=BUILD_RANGE_STRICT_FROM
+    except (KeyError,TypeError,ValueError):strict=True
+    return strict and abs(v-1)>1e-9
 
 def effective(m,decisions):
     review=m['review']|decisions.get(m['match_id'],{})
