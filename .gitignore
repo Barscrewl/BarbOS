@@ -8,3 +8,6 @@ data/*
 !data/matches.json.gz
 !data/matches_index.csv
 BARBOS-CURRENT.txt
+barbos_stats.txt
+barbos_map_winrates.txt
+barbos_top35.txt

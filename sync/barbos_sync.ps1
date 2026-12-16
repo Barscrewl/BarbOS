@@ -146,6 +146,8 @@ try {
     Log "own extract: $(@($script:LastOut | Where-Object { $_ -match '^\{"files"' })[-1]); inbox files to merge: $($inboxNew.Count)"
     $files = @(); if (Test-Path $own) { $files += $own }; $files += @($inboxNew | ForEach-Object { Join-Path $Inbox $_ })
     if (-not $files.Count -and -not $Force) {
+        [void](Run 'stats file' $Py @("$Repo\stats_file.py"))
+        [void](Run 'discord lists' $Py @("$Repo\discord_lists.py"))
         if ((Ahead $Repo) -gt 0) { Log 'unpushed BarbOS commit from an earlier run'; [void](Push $Repo) }
         Log 'nothing new'; return
     }
@@ -167,6 +169,8 @@ try {
         [void](G $Repo @('checkout', '--', 'public', 'data/matches.json.gz', 'data/matches_index.csv', 'RESULTS.md'))
         return
     }
+    [void](Run 'stats file' $Py @("$Repo\stats_file.py"))   # local barbos_stats.txt (gitignored)
+    [void](Run 'discord lists' $Py @("$Repo\discord_lists.py"))   # local barbos_map_winrates.txt + barbos_top35.txt (gitignored)
     if ($inboxNew.Count) { Add-Content -Path $mergedList -Value $inboxNew -Encoding UTF8 }
     $after = (& $Py -c "import json;print(len(json.load(open(r'$Repo\data\matches.json',encoding='utf8'))['matches']))").Trim()
     Log "matches: $before -> $after"
