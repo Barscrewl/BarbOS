@@ -11,8 +11,8 @@
   9  [Crd]MourningPhoenix    33.66  40.29  6.63   40   30-10
  10  [V]ic                   33.12  37.98  4.86  152  115-37
  11  Skullhead               31.84  37.98  6.14   50   32-18
- 12  NoBrainCellGaming       31.19  36.29  5.10  107   59-48
- 13  EVILBROCCOLI            31.00  37.63  6.63   33    25-8
+ 12  EVILBROCCOLI            31.00  37.63  6.63   33    25-8
+ 13  NoBrainCellGaming       30.97  36.06  5.08  108   59-49
  14  Vinagrito               30.79  36.37  5.58   64   35-29
  15  KingBenjai              30.72  38.01  7.29   25    20-5
  16  SK10                    30.14  37.03  6.89   33    26-7
