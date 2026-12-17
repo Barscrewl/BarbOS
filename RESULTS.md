@@ -46,7 +46,7 @@ Chronological prediction on the last 342 rated matches: Brier 0.179 vs 0.250 for
 
 Cutoff: 2026-09-15T00:00:00-07:00 (Pacific).
 
-Scanned **6,044** .sdfz files. Preserved **2,096** qualifying match entries. Rated **1,687**; excluded **409** pending review or because the result/layout/data is unsuitable.
+Scanned **6,045** .sdfz files. Preserved **2,097** qualifying match entries. Rated **1,687**; excluded **410** pending review or because the result/layout/data is unsuitable.
 
 Rated results: **709 human wins**, **978 AI wins**. Humans rated: **2,438**.
 
@@ -87,7 +87,7 @@ Every bonus/configuration uses a fixed seed, sigma=1. Non-anchor seeds are provi
 
 ## Data limits
 
-173 matches have stop/cheat signals. Signals require review and do not establish wrongdoing. Four damaged gzip replays were recovered as partial match entries and excluded. Four in-period zero-byte files have no readable roster or cache and appear only in scan_manifest.json. No actual admin cheating judgments have been entered.
+174 matches have stop/cheat signals. Signals require review and do not establish wrongdoing. Four damaged gzip replays were recovered as partial match entries and excluded. Four in-period zero-byte files have no readable roster or cache and appear only in scan_manifest.json. No actual admin cheating judgments have been entered.
 
 The owner supplied the shared discussion text after the first run. The primary output now implements human-only persistence and frozen versioned opponent seeds. The initial joint-learning run is preserved under data/calibration_baseline. Public ratings and code are published on GitHub; raw replay data remains local.
 
@@ -97,9 +97,9 @@ This is a custom anchored Plackett-Luce run, not BAR's official rating service o
 
 | Flag | Matches |
 |---|---:|
-| nondecisive_or_unknown_winner | 325 |
-| no_decisive_winner | 322 |
-| stop_or_cheat_signal_requires_review | 173 |
+| nondecisive_or_unknown_winner | 326 |
+| no_decisive_winner | 323 |
+| stop_or_cheat_signal_requires_review | 174 |
 | no_startplaying_packet | 144 |
 | shared_human_team_requires_model | 42 |
 | additional_ai_participants | 8 |
