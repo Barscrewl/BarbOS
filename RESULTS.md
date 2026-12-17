@@ -2,7 +2,7 @@
 
 ## Primary ratings: all bots learn, +50 seeded 21 then varies (owner 2026-11-24)
 
-The published lists in public/ come from data/varying: every SMRTBARb bonus configuration's mu and sigma vary from match to match; +50 starts at mu 21, sigma 25/3 and varies too (fixed at 21/1 until 2026-11-24). Bots start from their seed mean (barbos-fixed-v2) with sigma 25/3. Rated **1,727** matches, **2,466** humans.
+The published lists in public/ come from data/varying: every SMRTBARb bonus configuration's mu and sigma vary from match to match; +50 starts at mu 21, sigma 25/3 and varies too (fixed at 21/1 until 2026-11-24). Bots start from their seed mean (barbos-fixed-v2) with sigma 25/3. Rated **1,728** matches, **2,466** humans.
 
 Chronological prediction on the last 346 rated matches: Brier 0.185 vs 0.250 for constant 50%; mean predicted human win 36.0%, observed 38.2%.
 
@@ -23,7 +23,7 @@ Chronological prediction on the last 346 rated matches: Brier 0.185 vs 0.250 for
 | +51 | 16.21 | 24.51 | 8.30 | 1 | 0 |
 | +52 | 15.45 | 23.40 | 7.95 | 10 | 4 |
 | +53 | 18.53 | 26.66 | 8.12 | 8 | 2 |
-| +55 | 24.11 | 28.32 | 4.21 | 287 | 176 |
+| +55 | 24.23 | 28.44 | 4.20 | 288 | 177 |
 | +57 | 20.59 | 28.06 | 7.47 | 32 | 11 |
 | +58 | 21.61 | 29.49 | 7.88 | 12 | 9 |
 | +59 | 18.91 | 27.06 | 8.15 | 6 | 3 |
@@ -46,9 +46,9 @@ Chronological prediction on the last 346 rated matches: Brier 0.185 vs 0.250 for
 
 Cutoff: 2026-09-15T00:00:00-07:00 (Pacific).
 
-Scanned **6,066** .sdfz files. Preserved **2,118** qualifying match entries. Rated **1,705**; excluded **413** pending review or because the result/layout/data is unsuitable.
+Scanned **6,068** .sdfz files. Preserved **2,120** qualifying match entries. Rated **1,706**; excluded **414** pending review or because the result/layout/data is unsuitable.
 
-Rated results: **714 human wins**, **991 AI wins**. Humans rated: **2,456**.
+Rated results: **714 human wins**, **992 AI wins**. Humans rated: **2,456**.
 
 SMRTBARb +50 is fixed at **mu 21, sigma 1, match rating 20** for each of the eight seats. All rated entities connect to that anchor through the match graph. Human priors are mu 25, sigma 25/3; lobby PvP ratings are preserved as context, not used as BarbOS priors.
 
@@ -69,7 +69,7 @@ Every bonus/configuration uses a fixed seed, sigma=1. Non-anchor seeds are provi
 | +48 | 22.70 (fixed) | 23.70 | 1.00 | 1 | 0 |
 | +50 | 20.00 (fixed) | 21.00 | 1.00 | 705 | 427 |
 | +52 | 21.75 (fixed) | 22.75 | 1.00 | 10 | 4 |
-| +55 | 27.16 (fixed) | 28.16 | 1.00 | 287 | 176 |
+| +55 | 27.16 (fixed) | 28.16 | 1.00 | 288 | 177 |
 | +57 | 21.34 (fixed) | 22.34 | 1.00 | 32 | 11 |
 | +58 | 27.16 (fixed) | 28.16 | 1.00 | 12 | 9 |
 | +60 | 24.69 (fixed) | 25.69 | 1.00 | 227 | 122 |
@@ -97,10 +97,10 @@ This is a custom anchored Plackett-Luce run, not BAR's official rating service o
 
 | Flag | Matches |
 |---|---:|
-| nondecisive_or_unknown_winner | 329 |
-| no_decisive_winner | 326 |
+| nondecisive_or_unknown_winner | 330 |
+| no_decisive_winner | 327 |
 | stop_or_cheat_signal_requires_review | 174 |
-| no_startplaying_packet | 146 |
+| no_startplaying_packet | 147 |
 | shared_human_team_requires_model | 43 |
 | additional_ai_participants | 8 |
 | human_handicap_requires_model | 8 |
@@ -115,9 +115,9 @@ Counts overlap: a match may have several flags.
 
 ## Forward evaluation
 
-Seeds were calibrated on 630 earlier eligible matches; 1056 later matches were predicted before their human rating updates.
+Seeds were calibrated on 630 earlier eligible matches; 1057 later matches were predicted before their human rating updates.
 
-Mean predicted human win probability: 53.4%; observed human wins: 39.8%. Brier score: 0.292, versus 0.250 for constant 50% predictions (lower is better).
+Mean predicted human win probability: 53.4%; observed human wins: 39.7%. Brier score: 0.292, versus 0.250 for constant 50% predictions (lower is better).
 
 5 heldout matches used at least one uncalibrated default seed. Detailed evaluation by map, configuration, team size and probability bin is in data/prediction_evaluation.json.
 
