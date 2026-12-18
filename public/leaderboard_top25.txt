@@ -5,7 +5,7 @@
   3  Dive                    37.86  41.86  4.00  219  136-83
   4  Pyroglacious            37.52  43.78  6.25   71   61-10
   5  quejour                 35.15  40.33  5.18  100   72-28
-  6  Knochentroke            34.07  38.93  4.86  130   86-44
+  6  Knochentroke            33.84  38.68  4.84  131   86-45
   7  [APM]erevos             33.81  40.37  6.56   42    34-8
   8  [SMRT]SharpPencil       33.79  37.90  4.10  215 111-104
   9  [Crd]MourningPhoenix    33.66  40.29  6.63   40   30-10
