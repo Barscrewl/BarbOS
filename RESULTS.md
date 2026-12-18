@@ -2,9 +2,9 @@
 
 ## Primary ratings: all bots learn, +50 seeded 21 then varies (owner 2026-11-24)
 
-The published lists in public/ come from data/varying: every SMRTBARb bonus configuration's mu and sigma vary from match to match; +50 starts at mu 21, sigma 25/3 and varies too (fixed at 21/1 until 2026-11-24). Bots start from their seed mean (barbos-fixed-v2) with sigma 25/3. Rated **1,764** matches, **2,496** humans.
+The published lists in public/ come from data/varying: every SMRTBARb bonus configuration's mu and sigma vary from match to match; +50 starts at mu 21, sigma 25/3 and varies too (fixed at 21/1 until 2026-11-24). Bots start from their seed mean (barbos-fixed-v2) with sigma 25/3. Rated **1,765** matches, **2,496** humans.
 
-Chronological prediction on the last 353 rated matches: Brier 0.177 vs 0.250 for constant 50%; mean predicted human win 37.4%, observed 38.0%.
+Chronological prediction on the last 353 rated matches: Brier 0.177 vs 0.250 for constant 50%; mean predicted human win 37.6%, observed 38.2%.
 
 | Bonus | Match rating (mu-sigma) | mu | sigma | Matches | AI wins |
 |---:|---:|---:|---:|---:|---:|
@@ -34,7 +34,7 @@ Chronological prediction on the last 353 rated matches: Brier 0.177 vs 0.250 for
 | +68 | 18.08 | 26.31 | 8.23 | 3 | 1 |
 | +69 | 16.10 | 24.26 | 8.16 | 4 | 2 |
 | +70 | 20.37 | 27.38 | 7.01 | 39 | 22 |
-| +73 | 16.58 | 24.91 | 8.32 | 1 | 0 |
+| +73 | 16.48 | 24.79 | 8.31 | 2 | 0 |
 | +75 | 20.40 | 27.92 | 7.52 | 22 | 11 |
 | +79 | 16.43 | 24.74 | 8.31 | 1 | 0 |
 | +80 | 18.78 | 26.59 | 7.81 | 12 | 6 |
@@ -47,7 +47,7 @@ Chronological prediction on the last 353 rated matches: Brier 0.177 vs 0.250 for
 
 Cutoff: 2026-09-15T00:00:00-07:00 (Pacific).
 
-Scanned **6,111** .sdfz files. Preserved **2,163** qualifying match entries. Rated **1,741**; excluded **422** pending review or because the result/layout/data is unsuitable.
+Scanned **6,112** .sdfz files. Preserved **2,164** qualifying match entries. Rated **1,741**; excluded **423** pending review or because the result/layout/data is unsuitable.
 
 Rated results: **725 human wins**, **1016 AI wins**. Humans rated: **2,486**.
 
