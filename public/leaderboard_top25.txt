@@ -1,14 +1,14 @@
 ```
   #  Player                     OS     mu sigma    G     W-L
   1  Aslan3                  41.69  47.82  6.13   68    61-7
-  2  Sinbearer               40.34  46.58  6.24   55   42-13
+  2  Sinbearer               39.68  45.88  6.20   56   42-14
   3  Dive                    38.14  42.13  3.99  220  137-83
   4  Pyroglacious            37.52  43.78  6.25   71   61-10
   5  quejour                 35.15  40.33  5.18  100   72-28
   6  [APM]erevos             33.81  40.37  6.56   42    34-8
-  7  [SMRT]SharpPencil       33.79  37.90  4.10  215 111-104
-  8  [Crd]MourningPhoenix    33.66  40.29  6.63   40   30-10
-  9  Knochentroke            33.52  38.31  4.79  134   87-47
+  7  [Crd]MourningPhoenix    33.66  40.29  6.63   40   30-10
+  8  Knochentroke            33.52  38.31  4.79  134   87-47
+  9  [SMRT]SharpPencil       33.50  37.59  4.09  216 111-105
  10  [V]ic                   32.88  37.71  4.82  154  116-38
  11  NoBrainCellGaming       32.35  37.34  4.99  113   62-51
  12  Skullhead               31.84  37.98  6.14   50   32-18
@@ -28,5 +28,5 @@
   ...
  41  Mardock                 24.17  31.13  6.96   23    16-7
   ...
-184  [SMRT]Felnious          10.89  18.29  7.40   21    5-16
+185  [SMRT]Felnious          10.89  18.29  7.40   21    5-16
 ```
