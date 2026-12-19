@@ -8,7 +8,7 @@
   6  [APM]erevos             33.81  40.37  6.56   42    34-8
   7  [Crd]MourningPhoenix    33.66  40.29  6.63   40   30-10
   8  [SMRT]SharpPencil       33.27  37.35  4.08  217 111-106
-  9  Knochentroke            33.13  37.90  4.77  135   87-48
+  9  Knochentroke            32.82  37.57  4.75  136   87-49
  10  [V]ic                   32.53  37.29  4.76  161  121-40
  11  Skullhead               31.84  37.98  6.14   50   32-18
  12  NoBrainCellGaming       31.73  36.68  4.95  116   63-53
