@@ -5,10 +5,10 @@
   3  Dive                    38.83  42.77  3.95  228  143-85
   4  Pyroglacious            37.52  43.78  6.25   71   61-10
   5  quejour                 35.52  40.65  5.13  105   76-29
-  6  Knochentroke            33.92  38.62  4.70  139   89-50
-  7  [APM]erevos             33.81  40.37  6.56   42    34-8
-  8  [Crd]MourningPhoenix    33.66  40.29  6.63   40   30-10
-  9  [SMRT]SharpPencil       33.27  37.35  4.08  217 111-106
+  6  [APM]erevos             33.81  40.37  6.56   42    34-8
+  7  [Crd]MourningPhoenix    33.66  40.29  6.63   40   30-10
+  8  Knochentroke            33.44  38.12  4.68  140   89-51
+  9  [SMRT]SharpPencil       32.90  36.97  4.07  218 111-107
  10  [V]ic                   32.53  37.29  4.76  161  121-40
  11  Skullhead               31.84  37.98  6.14   50   32-18
  12  NoBrainCellGaming       31.73  36.68  4.95  116   63-53
