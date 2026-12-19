@@ -10,7 +10,7 @@
   8  Knochentroke            33.06  37.72  4.66  141   89-52
   9  NoBrainCellGaming       32.70  37.59  4.89  119   65-54
  10  [V]ic                   32.53  37.29  4.76  161  121-40
- 11  [SMRT]SharpPencil       32.40  36.42  4.02  223 112-111
+ 11  [SMRT]SharpPencil       32.17  36.18  4.01  224 112-112
  12  Skullhead               31.84  37.98  6.14   50   32-18
  13  EVILBROCCOLI            31.00  37.63  6.63   33    25-8
  14  Vinagrito               30.87  36.28  5.41   70   38-32
