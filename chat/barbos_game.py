@@ -5,7 +5,7 @@ import argparse, datetime as dt, glob, json, os, re
 ap = argparse.ArgumentParser()
 ap.add_argument('--data', default=os.path.join(os.environ['LOCALAPPDATA'], 'Programs', 'Beyond-All-Reason', 'data'))
 ap.add_argument('--ratings', action='append', default=[])
-ap.add_argument('--skip', default=r'^(\[[^\]]*\])?barscrewl')       # the host's own accounts
+ap.add_argument('--skip', default=r'^(\[[^\]]*\])?barscrewl')       # the host's own accounts; barbos_post.ps1 passes the names in host_names.txt
 a = ap.parse_args()
 out = dict(found=False, map='', demo='', load_start_utc='', loaded=False, loaded_utc='', ended=False, ai=False,
            players=[], skipped=[], unrated=[], lines=[], ratings='')

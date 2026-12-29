@@ -82,7 +82,9 @@ function Update-Ratings {
         Move-Item "$dl.tmp" $dl -Force; Log 'ratings: downloaded the published file'
     } catch { Log "ratings: download failed ($($_.Exception.Message)); using the newest local file" }
 }
-function Get-Game { $a = @("$PSScriptRoot\barbos_game.py", '--data', $data); foreach ($r in $ratings) { $a += '--ratings', $r }; (& $py @a) | ConvertFrom-Json }
+# the accounts that send the lines (never listed themselves): one regex, clan tag left out, in host_names.txt next to this script (local file, not in the repo)
+$hosts = 'barscrewl[^\]>]*'; if (Test-Path "$PSScriptRoot\host_names.txt") { $hosts = (Get-Content "$PSScriptRoot\host_names.txt" -TotalCount 1).Trim() }
+function Get-Game { $a = @("$PSScriptRoot\barbos_game.py", '--data', $data, '--skip', "^(\[[^\]]*\])?(?:$hosts)`$"); foreach ($r in $ratings) { $a += '--ratings', $r }; (& $py @a) | ConvertFrom-Json }
 function Get-Demo { Get-ChildItem "$data\demos" -Filter *.sdfz -File -ErrorAction SilentlyContinue | Sort-Object Name | Select-Object -Last 1 }
 function Test-Live($d) {      # the newest replay stays 0 bytes while its game loads and runs; one older than this spring.exe is a crash leftover
     if (-not $d -or (Get-Item -LiteralPath $d.FullName -ErrorAction SilentlyContinue).Length -ne 0) { return $false }
@@ -94,7 +96,7 @@ function Utc([string]$s) { ([datetimeoffset]::Parse($s, $iso)).UtcDateTime }
 function Get-Echo([long]$from, [string]$text) {   # '' = not in the game log yet, else 'everyone' / 'Spectators' / 'Allies' / ...
     $fs = [IO.File]::Open("$data\infolog.txt", 'Open', 'Read', 'ReadWrite,Delete')
     try { if ($fs.Length -lt $from) { $from = 0 }; [void]$fs.Seek($from, 'Begin'); $new = (New-Object IO.StreamReader($fs, [Text.Encoding]::UTF8)).ReadToEnd() } finally { $fs.Dispose() }
-    $m = [regex]::Match($new, '(?mi)^(?:\[[tf]=[^\]]*\])+ [<\[](?:\[[^\]]*\])?barscrewl[^\]>]*[\]>] (?:(\w+): )?' + [regex]::Escape($text) + '\s*$')
+    $m = [regex]::Match($new, '(?mi)^(?:\[[tf]=[^\]]*\])+ [<\[](?:\[[^\]]*\])?(?:' + $hosts + ')[\]>] (?:(\w+): )?' + [regex]::Escape($text) + '\s*$')
     if (-not $m.Success) { '' } elseif ($m.Groups[1].Success) { $m.Groups[1].Value } else { 'everyone' }
 }
 function Wait-Echo([long]$from, [string]$text, [double]$sec) { $t = Get-Date; do { $e = Get-Echo $from $text; if ($e) { return $e }; Start-Sleep -Milliseconds 100 } while (((Get-Date) - $t).TotalSeconds -lt $sec); '' }

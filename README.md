@@ -120,7 +120,7 @@ The shared link initially returned only a preview shell. The owner subsequently 
 
 `chat/barbos_post.ps1` posts the rated players of a game into everyone chat: a header line announcing BarbOS, then one line per player such as `Name: BarbOS 15.3 (3-9)` (rating, then wins-losses). `-Now` posts in the running game. `-AskedAt '<time>'` posts in the first game that loaded after that time, or waits for it. `-DryRun` only shows the lines, `-Status` shows an armed post and `-Stop` cancels it.
 
-`chat/barbos_game.py` reads the players from the game log and looks up their ratings; it changes nothing. `chat/SKILL.md` is the matching Claude skill. The post script runs from `BAR\scripts\bar-barbos` and needs the separate lobby scripts in `BAR\scripts\bar-control` and `BAR\scripts\bar-obs`, which are not in this repository.
+`chat/barbos_game.py` reads the players from the game log and looks up their ratings; it changes nothing. `chat/SKILL.md` is the matching Claude skill. The post script runs from `BAR\scripts\bar-barbos` and needs the separate lobby scripts in `BAR\scripts\bar-control` and `BAR\scripts\bar-obs`, which are not in this repository. The accounts that send the lines are named in a local `host_names.txt` next to the script (one regular expression); they are never listed.
 
 ## Reading SMRTBARb bonuses
 
