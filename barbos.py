@@ -1,11 +1,12 @@
 """Auditable BAR demo extraction and anchored OpenSkill 5.0.1 replay."""
 from __future__ import annotations
 import argparse, collections, concurrent.futures, csv, datetime as dt, gzip, hashlib
-import importlib.metadata, io, json, math, pathlib, re, struct, sys
+import importlib.metadata, io, json, math, os, pathlib, re, struct, sys
 from zoneinfo import ZoneInfo
 
 ROOT = pathlib.Path(__file__).resolve().parent
-DEMOS = pathlib.Path(r'C:\Users\artib\AppData\Local\Programs\Beyond-All-Reason\data\demos')
+DEMOS = pathlib.Path(os.environ.get('LOCALAPPDATA') or pathlib.Path.home()/'AppData'/'Local')/'Programs'/'Beyond-All-Reason'/'data'/'demos'
+MACHINE = os.environ.get('BARBOS_MACHINE') or os.environ.get('COMPUTERNAME', '')  # this computer's label in the local data (sync/barbos_sync.ps1 sets it)
 HEADER = struct.Struct('<16sii256s16sQ12i')
 TZ = ZoneInfo('America/Los_Angeles')
 CUTOFF = dt.datetime(2026,9,15,tzinfo=TZ)

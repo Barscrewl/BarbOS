@@ -1,5 +1,5 @@
-param([string]$Machine = 'GreenParrots', [string]$Bar = "$env:USERPROFILE\BAR")
-# One-time setup of a feeder PC (e.g. GreenParrots): clone BarbOS (public) and BarbOS-inbox (private; needs the
+param([string]$Machine = $env:COMPUTERNAME, [string]$Bar = "$env:USERPROFILE\BAR")
+# One-time setup of a feeder computer: clone BarbOS (public) and BarbOS-inbox (private; needs the
 # Barscrewl GitHub sign-in, e.g. `gh auth login` then `gh auth setup-git`), build the venv, test one sync, install the task.
 $ErrorActionPreference = 'Stop'
 New-Item -ItemType Directory -Force $Bar | Out-Null

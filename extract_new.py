@@ -9,7 +9,7 @@
 
 A file is new when its (bytes, mtime) differ from the state row. Zero-byte files (a game
 still recording) and files modified in the last --settle seconds are left for a later run.
-On VENGEANCE the state is data/scan_manifest.json itself (merge_matches.py updates it)."""
+On the writer the state is data/scan_manifest.json itself (merge_matches.py updates it)."""
 import argparse, collections, concurrent.futures, gzip, json, os, pathlib, sys, time
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import barbos
@@ -25,7 +25,7 @@ def load(path):
 def state_rows(path, machine):
     data = load(path)
     rows = data.get('files', []) if isinstance(data, dict) else []
-    return {r['path']: (r['bytes'], r['mtime_ns']) for r in rows if r.get('machine', 'VENGEANCE') == machine}
+    return {r['path']: (r['bytes'], r['mtime_ns']) for r in rows if r.get('machine', machine) == machine}
 
 
 def scan(a):
@@ -64,7 +64,7 @@ def scan(a):
 
 def mark(a):
     st = load(a.state) or {'files': []}
-    rows = {(r.get('machine', 'VENGEANCE'), r['path']): r for r in st['files']}
+    rows = {(r.get('machine', barbos.MACHINE), r['path']): r for r in st['files']}
     for f in a.outs:
         for r in load(f).get('files', []):
             rows[(r['machine'], r['path'])] = dict(path=r['path'], bytes=r['bytes'], mtime_ns=r['mtime_ns'], machine=r['machine'], status=r['status'])

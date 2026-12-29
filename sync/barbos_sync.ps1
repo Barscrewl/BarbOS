@@ -1,5 +1,5 @@
 ﻿param(
-    [string]$Machine = $(if ($env:COMPUTERNAME -eq 'VENGEANCE') { 'VENGEANCE' } else { 'GreenParrots' }),
+    [string]$Machine = '',  # this computer's label in the local data (default: the one it already uses, else its computer name)
     [ValidateSet('auto', 'writer', 'feeder')][string]$Role = 'auto',
     [switch]$NoPush,      # test: do everything except git push (writer still commits locally)
     [switch]$Force,       # writer: rerate and republish even when no replay is new
@@ -9,18 +9,23 @@
     [switch]$TestAlert   # send a test alert (toast + private GitHub issue), then close it, and exit
 )
 # BarbOS replay sync (scheduled every 30 min by sync\install_task.ps1).
-#   feeder (Green Parrots): extract new replays -> <inbox>\<Machine>\<stamp>.json.gz -> commit + push to the PRIVATE repo
+#   feeder: extract new replays -> <inbox>\<Machine>\<stamp>.json.gz -> commit + push to the PRIVATE repo
 #           Barscrewl/BarbOS-inbox. Those files include chat, so they never go to the public BarbOS repo.
-#   writer (VENGEANCE, the only PC that holds data\matches.json): pull the inbox, extract its own new replays, merge all by
+#   writer (the only computer that holds data\matches.json): pull the inbox, extract its own new replays, merge all by
 #           start time (merge_matches.py), rerate (barbos.py rate, varying_ratings.py), regenerate report/exports/leaderboard
 #           and the chat-free data\matches.json.gz, verify, then commit + push only the public outputs to Barscrewl/BarbOS main.
 # Runs at BelowNormal priority (children inherit) so a game on this PC keeps the CPU. Log: <SyncDir>\sync.log.
 $ErrorActionPreference = 'Continue'
-if ($Role -eq 'auto') { $Role = if ($Machine -eq 'VENGEANCE') { 'writer' } else { 'feeder' } }
 $Repo = Split-Path -Parent $PSScriptRoot
 $BarDir = Split-Path -Parent $Repo
 $Inbox = if ($InboxDir) { $InboxDir } else { Join-Path $BarDir 'BarbOS-inbox' }
 $SyncDir = if ($StateDir) { $StateDir } else { Join-Path $BarDir 'BarbOS-sync' }
+$FeederState = "$SyncDir\state.json"   # only feeders have it; the writer's state is data\scan_manifest.json
+if ($Role -eq 'auto') { $Role = if (-not (Test-Path $FeederState) -and (Test-Path "$Repo\data\matches.json")) { 'writer' } else { 'feeder' } }
+# A feeder keeps the label its state already uses: under a new label it would extract every replay again.
+if (-not $Machine -and $Role -eq 'feeder' -and (Test-Path $FeederState) -and (Get-Content $FeederState -Raw) -match '"machine":\s*"([^"]+)"') { $Machine = $Matches[1] }
+if (-not $Machine) { $Machine = $env:COMPUTERNAME }
+$env:BARBOS_MACHINE = $Machine   # read by barbos.py
 $DemoArg = if ($Demos) { @('--demos', $Demos) } else { @() }
 $Py = Join-Path $Repo '.venv\Scripts\python.exe'; if (-not (Test-Path $Py)) { $Py = 'python' }
 New-Item -ItemType Directory -Force $SyncDir, "$SyncDir\out" | Out-Null

@@ -26,7 +26,7 @@ for f in sys.argv[2:]:
                     prev['sources'].append(s); merged_sources += 1
                     if prev['observed_outcome']['result'] != m['observed_outcome']['result'] and 'duplicate_recording_outcome_disagreement' not in prev['automatic_flags']:
                         prev['automatic_flags'].append('duplicate_recording_outcome_disagreement')
-    key = lambda r: (r.get('machine', 'VENGEANCE'), r['path'])  # both PCs use the same demos path
+    key = lambda r: (r.get('machine', barbos.MACHINE), r['path'])  # two computers can have the same demos path
     rows = {key(r): r for r in mf['files']}
     for r in extra.get('files', []): rows[key(r)] = r  # newer scan wins (e.g. a once-live recording)
     mf['files'] = sorted(rows.values(), key=lambda r: r['path'])

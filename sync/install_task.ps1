@@ -2,7 +2,7 @@ param(
     [int]$Minutes = 30,
     [switch]$Remove,
     [switch]$RunNow,
-    [string]$Machine = ''          # passed through to barbos_sync.ps1 (default: VENGEANCE on VENGEANCE, else GreenParrots)
+    [string]$Machine = ''          # passed through to barbos_sync.ps1 (default: see barbos_sync.ps1)
 )
 # Registers (or removes) the "BarbOS replay sync" scheduled task for the logged-on user: barbos_sync.ps1 every $Minutes min.
 # Runs only while the user is logged on, so git can use the user's stored GitHub sign-in. Starts through wscript and

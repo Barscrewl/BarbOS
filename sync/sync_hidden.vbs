@@ -1,5 +1,5 @@
 ' Starts barbos_sync.ps1 with no visible window (used by the "BarbOS replay sync" scheduled task).
-' Any arguments are passed through, e.g. -Machine GreenParrots.
+' Any arguments are passed through, e.g. -Machine NAME.
 Set sh = CreateObject("WScript.Shell")
 dir = CreateObject("Scripting.FileSystemObject").GetParentFolderName(WScript.ScriptFullName)
 args = ""

@@ -1,6 +1,6 @@
 # BarbOS replay dataset and anchored ratings
 
-The working folder is `C:\Users\artib\BAR\BarbOS`. The GitHub repository at https://github.com/Barscrewl/BarbOS was empty when this work began. The code and public ratings are published here. The replay dataset is published without chat as data/matches.json.gz; chat and local calibration artifacts stay local. No game installation was changed.
+The GitHub repository at https://github.com/Barscrewl/BarbOS was empty when this work began. The code and public ratings are published here. The replay dataset is published without chat as data/matches.json.gz; chat and local calibration artifacts stay local. No game installation was changed.
 
 - [SMRTBARb bonus ratings only](public/barb_bonuses.csv)
 - [Match summaries showing each AI team and shared bonus](public/matches.csv)
@@ -17,7 +17,7 @@ These are provisional PvE ratings, not official BAR ratings. Displayed OS is mu 
 
 ## Published replay dataset
 
-`data/matches.json.gz` is the full qualifying-match dataset (same schema as the local `data/matches.json`) with only the `chat` field removed; `data/matches_index.csv` is its one-row-per-match index. Since 2026-11-12 it combines two machines: VENGEANCE (the owner's PC) and GreenParrots. Each entry's `sources[].machine` says which PC's recording it came from; a game recorded on both PCs is one entry with both sources (match_id is the replay's game ID). To add replays: run `incremental_extract.py <demos folder> <first filename date, e.g. 2026-11-12> <out.json>` on the machine that holds them, then `merge_matches.py <label> <out.json>` on the machine holding `data/`, then `barbos.py rate`, `varying_ratings.py`, `report.py`, `export_public.py`, `leaderboard.py`, `publish_dataset.py`, `verify_data.py`. The automatic replay sync below does all of this every 30 minutes.
+`data/matches.json.gz` is the full qualifying-match dataset (same schema as the local `data/matches.json`) with the `chat` field, folder paths and computer names removed; `data/matches_index.csv` is its one-row-per-match index. Since 2026-11-12 it combines two machines: the PC and the laptop. Each entry's `sources[].machine` (`pc` or `laptop`) says which one's recording it came from; a game recorded on both PCs is one entry with both sources (match_id is the replay's game ID). To add replays: run `incremental_extract.py <demos folder> <first filename date, e.g. 2026-11-12> <out.json>` on the machine that holds them, then `merge_matches.py <label> <out.json>` on the machine holding `data/`, then `barbos.py rate`, `varying_ratings.py`, `report.py`, `export_public.py`, `leaderboard.py`, `publish_dataset.py`, `verify_data.py`. The automatic replay sync below does all of this every 30 minutes.
 
 ## Files
 
@@ -88,7 +88,7 @@ Rerating reuses the existing frozen seed file; it does not silently recalibrate.
 ## Run again (PowerShell)
 
 ```powershell
-Set-Location C:\Users\artib\BAR\BarbOS
+Set-Location <your BarbOS folder>
 # Rebuild dataset from all demos, then rate and summarize:
 .\.venv\Scripts\python.exe barbos.py all
 .\.venv\Scripts\python.exe report.py
@@ -101,10 +101,10 @@ Set-Location C:\Users\artib\BAR\BarbOS
 
 ### Automatic replay sync
 
-`sync/install_task.ps1` registers the scheduled task "BarbOS replay sync" (every 30 min, hidden, BelowNormal priority) that runs `sync/barbos_sync.ps1`. Log: `C:\Users\artib\BAR\BarbOS-sync\sync.log`.
+`sync/install_task.ps1` registers the scheduled task "BarbOS replay sync" (every 30 min, hidden, BelowNormal priority) that runs `sync/barbos_sync.ps1`. Log: `BarbOS-sync\sync.log`, next to the repository folder.
 
-- **Feeder (GreenParrots):** `extract_new.py scan` extracts replays not yet handed off (state in `BAR\BarbOS-sync\state.json`; zero-byte and just-written files wait for a later run) into `BAR\BarbOS-inbox\GreenParrots\<UTC stamp>.json.gz` and pushes it to the **private** repo `Barscrewl/BarbOS-inbox`. Those files include chat; they never go to this public repo.
-- **Writer (VENGEANCE, the only holder of `data/matches.json`):** pulls the inbox, extracts its own new replays (state = `data/scan_manifest.json`), merges everything with `merge_matches.py` (dedupe on match_id, sorted by start time), then runs `barbos.py rate`, `varying_ratings.py`, `report.py`, `export_public.py`, `leaderboard.py`, `publish_dataset.py` (chat-free `data/matches.json.gz`) and `verify_data.py`, and commits and pushes only `public/`, `data/matches.json.gz`, `data/matches_index.csv` and `RESULTS.md`. If any step fails, `matches.json` and `scan_manifest.json` are restored and the inbox files stay unmerged for the next run.
+- **Feeder (the laptop):** `extract_new.py scan` extracts replays not yet handed off (state in `BAR\BarbOS-sync\state.json`; zero-byte and just-written files wait for a later run) into `BAR\BarbOS-inbox\<computer name>\<UTC stamp>.json.gz` and pushes it to the **private** repo `Barscrewl/BarbOS-inbox`. Those files include chat; they never go to this public repo.
+- **Writer (the PC, the only holder of `data/matches.json`):** pulls the inbox, extracts its own new replays (state = `data/scan_manifest.json`), merges everything with `merge_matches.py` (dedupe on match_id, sorted by start time), then runs `barbos.py rate`, `varying_ratings.py`, `report.py`, `export_public.py`, `leaderboard.py`, `publish_dataset.py` (chat-free `data/matches.json.gz`) and `verify_data.py`, and commits and pushes only `public/`, `data/matches.json.gz`, `data/matches_index.csv` and `RESULTS.md`. If any step fails, `matches.json` and `scan_manifest.json` are restored and the inbox files stay unmerged for the next run.
 
 Failures: every failed run adds a line to `BAR\BarbOS-sync\issues.log`. After 2 failed runs in a row the sync shows a Windows notification, writes `BAR\BarbOS-sync\ALERT.txt` and opens an issue in the private `Barscrewl/BarbOS-inbox` repo (GitHub e-mails the owner); the next successful run closes it. `-TestAlert` sends a test alert.
 
@@ -112,7 +112,7 @@ Manual run: `powershell -File sync\barbos_sync.ps1` (add `-NoPush` to test, `-Fo
 
 For a fresh environment, create a venv using Python 3.9+ and install `requirements.txt`. The checked run used Python 3.14.8, OpenSkill 5.0.1 and tzdata 2026.6. Optional `--demos`, `--output`, and `--workers` arguments control source, output and parallel parsing.
 
-Sources: [BAR rating guide](https://www.beyondallreason.info/guide/rating-and-lobby-balance), [OpenSkill installation](https://openskill.me/en/v5.0.1/installation.html), [models API](https://openskill.me/en/v5.0.1/api/openskill/models/index.html), [manual](https://openskill.me/en/v5.0.1/manual.html). Binary parsing follows the locally installed Recoil source definitions under `C:\Users\artib\BAR\bar-RecoilEngine\rts\System\LoadSave\demofile.h` and `rts\Net\Protocol\NetMessageTypes.h` / `BaseNetProtocol.cpp`.
+Sources: [BAR rating guide](https://www.beyondallreason.info/guide/rating-and-lobby-balance), [OpenSkill installation](https://openskill.me/en/v5.0.1/installation.html), [models API](https://openskill.me/en/v5.0.1/api/openskill/models/index.html), [manual](https://openskill.me/en/v5.0.1/manual.html). Binary parsing follows the locally installed Recoil source definitions under `bar-RecoilEngine\rts\System\LoadSave\demofile.h` and `rts\Net\Protocol\NetMessageTypes.h` / `BaseNetProtocol.cpp`.
 
 The shared link initially returned only a preview shell. The owner subsequently pasted its discussion, and the primary run was updated to its fixed-seed, human-only persistence policy. No AI/game files were installed or changed.
 
