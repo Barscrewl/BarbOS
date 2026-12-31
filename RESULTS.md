@@ -47,7 +47,7 @@ Chronological prediction on the last 381 rated matches: Brier 0.166 vs 0.250 for
 
 Cutoff: 2026-09-15T00:00:00-07:00 (Pacific).
 
-Scanned **6,283** .sdfz files. Preserved **2,331** qualifying match entries. Rated **1,880**; excluded **451** pending review or because the result/layout/data is unsuitable.
+Scanned **6,285** .sdfz files. Preserved **2,333** qualifying match entries. Rated **1,880**; excluded **453** pending review or because the result/layout/data is unsuitable.
 
 Rated results: **770 human wins**, **1110 AI wins**. Humans rated: **2,675**.
 
@@ -98,11 +98,11 @@ This is a custom anchored Plackett-Luce run, not BAR's official rating service o
 
 | Flag | Matches |
 |---|---:|
-| nondecisive_or_unknown_winner | 360 |
-| no_decisive_winner | 357 |
+| nondecisive_or_unknown_winner | 362 |
+| no_decisive_winner | 359 |
 | stop_or_cheat_signal_requires_review | 194 |
-| no_startplaying_packet | 166 |
-| shared_human_team_requires_model | 56 |
+| no_startplaying_packet | 168 |
+| shared_human_team_requires_model | 58 |
 | additional_ai_participants | 8 |
 | human_handicap_requires_model | 8 |
 | unsupported_team_layout | 7 |
